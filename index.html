@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#073b68">
+  <title>SmartJobs – geschützter Zugang</title>
+  <link rel="stylesheet" href="unlock.css">
+  <script src="unlock.js" defer></script>
+</head>
+<body>
+  <div class="gate-shell">
+    <header class="gate-header">
+      <a class="gate-brand" href="./" aria-label="SmartJobs Startseite"><span class="gate-emblem" aria-hidden="true">SJ</span><span>Smart<span class="gate-brand-accent">Jobs</span></span></a>
+      <span class="gate-header-note">Geschützter Projektzugang</span>
+    </header>
+    <main class="gate-main">
+      <section class="gate-card" aria-labelledby="gate-title">
+        <p class="gate-eyebrow">Willkommen bei SmartJobs</p>
+        <h1 id="gate-title">Website öffnen</h1>
+        <p class="gate-intro">Diese Website ist passwortgeschützt. Gib das Passwort ein, das du erhalten hast.</p>
+        <form id="unlock-form">
+          <label for="site-password">Passwort</label>
+          <div class="gate-password-wrap">
+            <input id="site-password" name="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required aria-describedby="gate-hint unlock-error">
+            <button id="toggle-password" class="gate-visibility" type="button" aria-controls="site-password" aria-pressed="false" aria-label="Passwort anzeigen">Anzeigen</button>
+          </div>
+          <p id="gate-hint" class="gate-hint">Dein Passwort wird nicht übertragen.</p>
+          <p id="unlock-error" class="gate-error" role="alert" aria-live="assertive" aria-atomic="true"></p>
+          <button id="unlock-submit" class="gate-submit" type="submit"><span>Website öffnen</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p id="gate-status" class="gate-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </form>
+        <noscript><p class="gate-error">Bitte aktiviere JavaScript, um die Website mit dem Passwort zu öffnen.</p></noscript>
+      </section>
+    </main>
+    <footer class="gate-footer">SmartJobs · Schulprojekt im Modul 336</footer>
+  </div>
+</body>
+</html>
