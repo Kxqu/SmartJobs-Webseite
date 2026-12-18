@@ -120,7 +120,7 @@
       document.write(html);
       document.close();
       const style = document.createElement('style');
-      style.textContent = '.sj-password-lock{position:fixed;right:16px;bottom:16px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 12px;border:1px solid #bacbd9;border-radius:7px;background:#fff;color:#214d6f;box-shadow:0 3px 14px #073b6812;font:600 12px/1.5 "Segoe UI",Arial,sans-serif;cursor:pointer}.sj-password-lock:hover{background:#edf4f9}.sj-password-lock:focus-visible{outline:3px solid #1769c2;outline-offset:3px}.sj-password-lock svg{width:14px;height:14px}@media print{.sj-password-lock{display:none}}';
+      style.textContent = '.sj-password-lock{position:fixed;right:16px;bottom:16px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:1px solid #7d93a8;border-radius:4px;background:#fff;color:#0a2440;box-shadow:0 4px 16px #0a244026;font:700 15px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;cursor:pointer}.sj-password-lock:hover{background:#e8f0fa}.sj-password-lock:focus-visible{outline:3px solid #1260c0;outline-offset:3px}.sj-password-lock svg{width:16px;height:16px}@media print{.sj-password-lock{display:none}}';
       document.head.append(style);
       const lock = document.createElement('button');
       lock.id = 'lock-site';
