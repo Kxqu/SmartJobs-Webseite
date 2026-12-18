@@ -116,6 +116,9 @@
       }
       if (/__SJ_ASSET_\d+__/.test(html)) throw new Error('missing asset');
       password.value = '';
+      // Nach dem Entsperren immer oben auf der Startseite beginnen.
+      history.scrollRestoration = 'manual';
+      history.replaceState(null, '', location.pathname + location.search);
       document.open();
       document.write(html);
       document.close();
