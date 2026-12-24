@@ -1,5 +1,5 @@
 * { box-sizing: border-box; }
-html { background: #fff; color-scheme: light; }
+html { background: #08121c; color-scheme: light; }
 body { margin: 0; color: #2c4258; font: 17px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
 button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
@@ -10,9 +10,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #1260c0; outline-offs
 .gate-shell { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
 /* Weissraum des Logobilds abschneiden, damit Koffer und Schriftzug mittig sitzen */
 .gate-logo { position: relative; left: 9px; display: block; width: 219px; height: 151px; margin: 0 auto 26px; object-fit: cover; object-position: 50% 74%; }
-.gate-main { flex: 1; display: grid; place-items: center; padding: 56px 20px; background: #0a2440; }
+.gate-main { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 36px; padding: 56px 20px 64px; background: radial-gradient(900px 500px at 10% 0%, #18487a 0%, #18487a00 70%), radial-gradient(800px 500px at 100% 100%, #0b5b66 0%, #0b5b6600 70%), #0a2440; }
 .gate-card { width: min(100%, 480px); padding: 40px; border-top: 5px solid #2fd0c0; border-radius: 4px; background: #fff; }
-h1 { text-align: center; margin: 0 0 14px; color: #0a2440; font-size: 40px; line-height: 1.08; letter-spacing: -.035em; font-weight: 700; }
+h1, h2 { margin: 0; letter-spacing: -.035em; font-weight: 700; line-height: 1.08; }
+.gate-card h2 { text-align: center; margin: 0 0 14px; color: #0a2440; font-size: 36px; }
 .gate-intro { margin: 0 0 28px; text-align: center; }
 label { display: block; margin-bottom: 8px; color: #0a2440; font-size: 16px; font-weight: 700; }
 .gate-password-wrap { display: flex; min-width: 0; border: 1px solid #7d93a8; border-radius: 4px; background: #fff; }
@@ -29,11 +30,25 @@ label { display: block; margin-bottom: 8px; color: #0a2440; font-size: 16px; fon
 .gate-submit:disabled { border-color: #4a6f9c; background: #4a6f9c; }
 .gate-submit svg { width: 20px; height: 20px; }
 .gate-status { min-height: 24px; margin: 12px 0 -12px; text-align: center; font-size: 15px; }
-.gate-footer { padding: 22px 20px; color: #55697d; text-align: center; font-size: 15px; }
+.gate-footer { padding: 22px 20px; color: #93a7ba; background: #08121c; text-align: center; font-size: 15px; }
 @media (max-width: 560px) {
   .gate-main { place-items: start center; padding: 28px 18px; }
   .gate-card { padding: 28px 20px; }
-  h1 { font-size: 34px; }
+  .gate-card h2 { font-size: 30px; }
+  .gate-hero h1 { font-size: 32px; }
+  .gate-main { gap: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 @media (forced-colors: active) { .gate-password-wrap { border-color: CanvasText; } .gate-submit { border-color: ButtonText; } }
+.gate-hero { width: min(100%, 760px); text-align: center; color: #c9d8e6; }
+.gate-eyebrow { margin: 0 0 12px; color: #6fe3d6; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.gate-hero h1 { color: #fff; font-size: 46px; }
+.gate-lead { margin: 16px auto 0; max-width: 620px; font-size: 18px; }
+.gate-card { border-top: 0; border-radius: 18px; box-shadow: 0 30px 70px -20px #00000080; }
+.gate-about { width: min(100%, 960px); color: #c9d8e6; }
+.gate-about h2 { margin-bottom: 18px; color: #fff; font-size: 26px; text-align: center; }
+.gate-features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.gate-features li { display: grid; gap: 6px; align-content: start; padding: 20px; border: 1px solid #ffffff1f; border-radius: 14px; background: #ffffff0d; font-size: 15px; line-height: 1.5; }
+.gate-features strong { color: #fff; font-size: 17px; }
+@media (max-width: 900px) { .gate-features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .gate-features { grid-template-columns: 1fr; } .gate-lead { font-size: 16px; } .gate-hero h1 { font-size: 32px; } .gate-about h2 { font-size: 22px; } }
